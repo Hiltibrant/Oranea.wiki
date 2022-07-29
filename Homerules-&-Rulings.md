@@ -10,6 +10,15 @@ Players may choose as to whether their rest is safe or unsafe according to their
 **Unsafe Rest:** The adventurers rest while setting watch, with characters alternating wakefulness and sleep on a decided routine.
 - Characters heal 1 HP per night (6-8 hours) of rest.
 
+### Burning Oil
+A classic favorite of dungeoneers, kobolds, and the generally devious the world over.
+- A flask of oil will create a pool of oil ~5 feet in diameter that will burn for 1d4 turns.
+- A thrown flask has a 90% chance of shattering (roll 1d10, failing on 1).
+- Creatures within 5 feet of the shattered flask must make a dexterity check or be splashed.
+- Splashed creatures take 1d4 damage upon ignition, or immediately if oil is already ignited.
+- Creatures directly hit with the flask take 1d4 damage per turn upon ignition, or immediately if oil is already ignited.
+- Lit creatures may use a quick action to attempt to put themselves out (DC 11).
+
 ### Conditions
 **Blinded:**
 - Can’t see and automatically fails any ability check that requires sight.
