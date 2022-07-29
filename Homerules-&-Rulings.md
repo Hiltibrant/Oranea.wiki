@@ -1,4 +1,15 @@
 ## Five Torches Deep
+### Resting
+Players may choose as to whether their rest is safe or unsafe according to their own thought. Characters caught by hostile creatures during a safe rest will be defenseless; during an unsafe rest, the character(s) on watch will be fully prepared for combat, though without the benefits of rest.
+
+**Safe Rest:** The adventurers rest without setting watch, sleeping comfortably and without anxiety.
+- Characters heal 1 HP per level per night (6-8 hours) of rest.
+- Spellcasting characters' blocked spell levels (due to magical mishaps) are freed.
+- Exhausted characters may spend food and roll a resilience check to cure exhaustion. Medical care gives advantage.
+
+**Unsafe Rest:** The adventurers rest while setting watch, with characters alternating wakefulness and sleep on a decided routine.
+- Characters heal 1 HP per night (6-8 hours) of rest.
+
 ### Conditions
 **Blinded:**
 - Can’t see and automatically fails any ability check that requires sight.
